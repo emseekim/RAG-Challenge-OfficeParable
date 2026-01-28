@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+faiss_index_minsu1/ # FAISS 인덱스도 제외
